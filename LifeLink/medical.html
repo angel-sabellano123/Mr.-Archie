@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Staff | LifeLink</title>
+    <link rel="stylesheet" href="css/medical.css">
+    <script src="js/data.js" defer></script>
+    <script src="js/auth.js" defer></script>
+    <script src="js/medical.js" defer></script>
+</head>
+<body class="dashboard-page">
+    <header class="dashboard-header">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">L</span> LifeLink</a>
+            <div class="header-user">
+                <span>Medical Staff</span>
+                <button class="text-button" data-logout>Log out</button>
+            </div>
+        </header>
+    <main class="dashboard-main">
+        <section class="welcome-row"><div><p class="eyebrow">MEDICAL STAFF</p>
+            <h1>Donor check-in</h1>
+            <p class="muted">Review approved appointments and record donation outcomes.</p>
+        </div></section>
+        <section class="stats-grid"><article class="stat-card"><p>Approved appointments</p>
+            <h2 id="approvedCount">0</h2></article><article class="stat-card">
+                <p>Checked in</p>
+                <h2 id="checkedInCount">0</h2>
+            </article>
+            <article class="stat-card">
+                    <p>Completed donations</p><h2 id="completedCount">0</h2>
+                </article></section>
+        <section class="content-card">
+            <p class="eyebrow">APPOINTMENT RECORDS</p>
+            <h2>Donor list</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Donor</th>
+                            <th>Appointment</th>
+                            <th>Location</th><th>Status</th>
+                            <th>Donation outcome</th><th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="medicalRows"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <div class="toast" id="toast" role="status"></div>
+</body>
+</html>

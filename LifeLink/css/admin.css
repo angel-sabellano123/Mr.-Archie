@@ -1,0 +1,39 @@
+:root {
+    --navy: #172b4d;
+    --muted: #718096;
+    --red: #d94352;
+    --red-dark: #bd3040;
+    --pale: #fff3f3;
+    --line: #e9edf2;
+    --surface: #ffffff;
+    --background: #f6f8fb;
+    --green: #23845b;
+    --shadow: 0 16px 45px rgba(26, 42, 68, 0.08);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: var(--navy);
+    font-family: 'DM Sans', sans-serif;
+    background: var(--background);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Manrope', sans-serif;
+}
